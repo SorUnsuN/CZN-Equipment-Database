@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CZN Equipment Database</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Chaos Zero Nightmare Equipment</h1>
+            <p>Complete Equipment Database with Filters & Views</p>
+        </header>
+
+        <!-- Controls Section -->
+        <div class="controls">
+            <!-- Search Bar -->
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search equipment by name..."
+                    class="search-input"
+                >
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="typeFilter">Equipment Type:</label>
+                    <select id="typeFilter" class="filter-select">
+                        <option value="">All Types</option>
+                        <option value="Weapon">Weapons</option>
+                        <option value="Armor">Armor</option>
+                        <option value="Trinket">Trinkets</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="rarityFilter">Rarity:</label>
+                    <select id="rarityFilter" class="filter-select">
+                        <option value="">All Rarities</option>
+                        <option value="Rare">Rare</option>
+                        <option value="Legendary">Legendary</option>
+                        <option value="Mystic">Mystic (Unique)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="locationFilter">Where to Get:</label>
+                    <select id="locationFilter" class="filter-select">
+                        <option value="">All Locations</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- View Toggle & Reset -->
+            <div class="view-controls">
+                <div class="view-toggle">
+                    <button id="iconViewBtn" class="view-btn active" title="Icon View">
+                        <span>🎨</span> Icon
+                    </button>
+                    <button id="listViewBtn" class="view-btn" title="List View">
+                        <span>📋</span> List
+                    </button>
+                </div>
+                <button id="resetBtn" class="reset-btn">Reset All</button>
+            </div>
+        </div>
+
+        <!-- Results Info -->
+        <div class="results-info">
+            <span id="resultCount">Loading...</span>
+        </div>
+
+        <!-- Content Area -->
+        <div id="content" class="content icon-view">
+            <!-- Equipment will be loaded here -->
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
